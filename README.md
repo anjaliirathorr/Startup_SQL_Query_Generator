@@ -6,7 +6,7 @@ AI-Powered SQL Query Generator for Startup Insights This project is an AI-driven
 
 ✅ Similarity Matching: Applies cosine similarity to match user queries to the most relevant table.
 
-✅ LLM Integration: Generates SQL queries using Groq’s API (llama3-70b-8192).
+✅ LLM Integration: Generates SQL queries using Gemini API (Gemini 2.5 Pro). 
 
 ✅ Multi-CSV Support: Dynamically loads and processes multiple dataset files.
 
